@@ -1,4 +1,5 @@
 ## First Solution ##
+C++
 ```C++
 class Solution {
 public:
@@ -30,6 +31,7 @@ public:
 ```
 
 ## Second Solution ##
+C++
 ```C++
 class Solution {
 public:
@@ -47,6 +49,7 @@ public:
 };
 ```
 
+C
 ```C
 bool isAnagram(char* s, char* t) {
     if (NULL == s && NULL == t) return true;
