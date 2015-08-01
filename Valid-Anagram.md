@@ -46,3 +46,23 @@ public:
     }
 };
 ```
+
+```C
+bool isAnagram(char* s, char* t) {
+    if (NULL == s && NULL == t) return true;
+    if (NULL != s && NULL == t) return false;
+    if (NULL == s && NULL != t) return false;
+    
+    int sum = 0;
+    while (*s != '\0')
+    {
+        if (*t == '\0') return false;
+        sum += (*s - *t);
+        ++s;
+        ++t;
+    }
+    if (*t != '\0') return false;
+    
+    return (0 == sum);
+}
+```
